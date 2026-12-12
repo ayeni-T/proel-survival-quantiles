@@ -1,0 +1,20 @@
+{
+ "NCCTG lung (female - male)": {
+  "evals": 75465,
+  "limits": 122,
+  "fallback_at_argmin": 0,
+  "fallback_anywhere_in_profile": 57
+ },
+ "VA lung (standard - test)": {
+  "evals": 58815,
+  "limits": 122,
+  "fallback_at_argmin": 0,
+  "fallback_anywhere_in_profile": 22
+ },
+ "GBSG2 (hormone - no hormone)": {
+  "evals": 71899,
+  "limits": 84,
+  "fallback_at_argmin": 0,
+  "fallback_anywhere_in_profile": 43
+ }
+}
